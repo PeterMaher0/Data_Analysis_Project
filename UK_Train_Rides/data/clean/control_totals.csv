@@ -1,0 +1,11 @@
+metric,value
+rows,31653
+total_price,741921
+price_of_refund_requests,38702
+refund_requests,1118
+on_time,27481
+delayed,2292
+cancelled,1880
+distinct_stations,31
+first_journey_date,2024-01-01
+last_journey_date,2024-04-30

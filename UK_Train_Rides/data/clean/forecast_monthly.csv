@@ -1,0 +1,5 @@
+month,target,method,forecast_total,lower_total,upper_total,backtest_avg_month_error_pct,backtest_max_month_error_pct
+2024-05,rides,Historical average,8355.2,8076.4,8633.9,1.7,3.3
+2024-05,revenue,Ridge (weekday),195496.8,154289.5,236704.1,10.8,21.1
+2024-05,first_class,Ridge (weekday),803.6,769.1,838.2,4.2,4.3
+2024-05,standard_class,Historical average,7549.4,7307.4,7791.5,1.5,3.2

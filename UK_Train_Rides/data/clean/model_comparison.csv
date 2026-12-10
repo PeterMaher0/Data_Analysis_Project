@@ -1,0 +1,17 @@
+target,method,mae,mape,month_total_error_pct,mae_vs_naive_pct,mae_vs_average_pct
+first_class,Historical average,4.53,18.48,4.28,-26.11,0.0
+first_class,Naive (last day),6.13,25.92,19.08,0.0,35.33
+first_class,Ridge (weekday),4.3,17.55,4.16,-29.86,-5.08
+first_class,"Same weekday, last 4 weeks",4.34,17.67,3.56,-29.22,-4.22
+revenue,Historical average,834.5,14.44,10.73,-61.65,0.0
+revenue,Naive (last day),2175.8,38.0,35.61,0.0,160.73
+revenue,Ridge (weekday),807.86,13.99,10.83,-62.87,-3.19
+revenue,"Same weekday, last 4 weeks",937.56,15.99,12.56,-56.91,12.35
+rides,Historical average,15.96,5.97,1.71,-34.25,0.0
+rides,Naive (last day),24.27,9.03,7.43,0.0,52.09
+rides,Ridge (weekday),16.4,6.12,1.76,-32.42,2.78
+rides,"Same weekday, last 4 weeks",16.94,6.29,2.28,-30.19,6.18
+standard_class,Historical average,14.26,5.93,1.5,-29.83,0.0
+standard_class,Naive (last day),20.33,8.37,7.04,0.0,42.5
+standard_class,Ridge (weekday),14.86,6.14,1.54,-26.89,4.19
+standard_class,"Same weekday, last 4 weeks",15.62,6.43,2.21,-23.14,9.53

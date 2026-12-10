@@ -1,0 +1,25 @@
+level,id,rule,decision
+row,f10dc9f2-80c3-4b9f-8b72,Delayed but 0 minutes late,Keep
+row,add29bde-e183-426a-adca,Delayed but 0 minutes late,Keep
+row,3d6c240e-5c33-4665-9144,Delayed but 0 minutes late,Keep
+row,2b2bf794-2111-44bf-8758,Delayed but 0 minutes late,Keep
+row,bd082832-41f9-4364-a8d2,Delayed but 0 minutes late,Keep
+row,73bc8893-5e5f-47c6-951b,Delayed but 0 minutes late,Keep
+row,97203c12-be97-4199-8ac0,Delayed but 0 minutes late,Keep
+row,3d6779a3-1206-4b3b-872f,Delayed but 0 minutes late,Keep
+row,9fe75f16-a67a-4d45-9c92,Delayed but 0 minutes late,Keep
+row,9479bec9-2e01-4aac-be28,Delayed but 0 minutes late,Keep
+row,1923b77a-c469-41e7-98ea,Delayed but 0 minutes late,Keep
+row,c6a831e2-45a2-4089-8161,Delayed but 0 minutes late,Keep
+row,bfea5b54-7877-4ab1-9fed,Delayed but 0 minutes late,Keep
+row,441924c9-c008-4102-8b1d,Delayed but 0 minutes late,Keep
+row,cacaaff8-cede-4f77-9ae1,Delayed but 0 minutes late,Keep
+row,1f6f2747-3b49-40f4-a159,Delayed but 0 minutes late,Keep
+row,8a62b6cd-d298-420c-a4fa,Delayed but 0 minutes late,Keep
+row,67488422-ff65-46f9-b35b,Delayed but 0 minutes late,Keep
+day,2024-01-01,Fewer than 75% of the median daily tickets,"Keep in the data, exclude from the forecasts"
+day,2024-01-02,Fewer than 75% of the median daily tickets,"Keep in the data, exclude from the forecasts"
+day,2024-03-01,Fewer than 75% of the median daily tickets,"Keep in the data, exclude from the forecasts"
+day,2024-03-02,Fewer than 75% of the median daily tickets,"Keep in the data, exclude from the forecasts"
+day,2024-04-01,Fewer than 75% of the median daily tickets,"Keep in the data, exclude from the forecasts"
+day,2024-04-02,Fewer than 75% of the median daily tickets,"Keep in the data, exclude from the forecasts"
